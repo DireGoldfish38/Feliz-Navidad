@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Navidad 🎄</title>
+
+    <!-- Fuentes elegantes -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: radial-gradient(circle at top, #ff6f61, #8b0000);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Poppins', sans-serif;
+            color: #fff;
+            padding: 20px;
+            overflow: hidden;
+        }
+
+        /* Copos de nieve */
+        .snow {
+            position: fixed;
+            top: -10px;
+            width: 10px;
+            height: 10px;
+            background: white;
+            border-radius: 50%;
+            opacity: 0.8;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(110vh);
+            }
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(12px);
+            border-radius: 28px;
+            padding: 40px 28px;
+            max-width: 390px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.35);
+            animation: fadeIn 1.6s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.95) translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1) translateY(0);
+            }
+        }
+
+        .emoji {
+            font-size: 3.8em;
+            margin-bottom: 12px;
+            animation: brillo 2.5s infinite;
+        }
+
+        @keyframes brillo {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.08); }
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.3em;
+            margin: 10px 0;
+        }
+
+        p {
+            font-size: 1.05em;
+            line-height: 1.75;
+            margin: 16px 0;
+        }
+
+        .firma {
+            margin-top: 28px;
+            font-size: 1em;
+            opacity: 0.95;
+        }
+
+        .firma span {
+            color: #ffd1d1;
+            font-size: 1.3em;
+        }
+
+        /* Enlace GitHub */
+        .github {
+            color: #ffd1d1;
+            text-decoration: none;
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+
+        .github:hover {
+            text-decoration: underline;
+            opacity: 1;
+        }
+
+        @media (max-width: 360px) {
+            h1 {
+                font-size: 2em;
+            }
+
+            p {
+                font-size: 0.95em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Copos -->
+    <div class="snow" style="left:10%; animation-duration:8s;"></div>
+    <div class="snow" style="left:30%; animation-duration:10s;"></div>
+    <div class="snow" style="left:50%; animation-duration:7s;"></div>
+    <div class="snow" style="left:70%; animation-duration:9s;"></div>
+    <div class="snow" style="left:90%; animation-duration:11s;"></div>
+
+    <div class="card">
+        <div class="emoji">🎄✨</div>
+
+        <h1>¡Feliz Navidad!</h1>
+
+        <p>
+            Que esta Navidad ilumine tu vida  
+            con la misma ternura con la que sonríes,  
+            y que cada abrazo se convierta en un recuerdo eterno.
+        </p>
+
+        <p>
+            Que el amor te encuentre siempre,  
+            que la paz abrace tu corazón  
+            y que la magia de hoy te acompañe todo el año.
+        </p>
+
+        <div class="firma">
+            Con todo mi cariño, Cristian <span>❤️</span><br>
+            <a href="https://github.com/DireGoldfish38" target="_blank" class="github">
+                @DireGoldfish38
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
+
